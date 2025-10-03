@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soluciones Eléctricas y Sistemas de Seguridad</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+:root{
+  --bg1:#001219;
+  --electric:#00f5ff;
+  --accent:#00b7ff;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Montserrat,Arial,sans-serif;color:#e6f7ff;background:var(--bg1);scroll-behavior:smooth}
+
+/* NAV */
+header{
+  background:#001a2b;
+  padding:10px 30px;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+/* Logo a la izquierda */
+.nav-left{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.nav-left img{
+  height:80px;  /* logo más grande */
+}
+.nav-left span{
+  font-weight:bold;
+  color:#00f5ff;
+  font-size:1.2rem;
+}
+
+/* Enlaces centrados */
+.nav-center{
+  flex:1;
+  text-align:center;
+}
+.nav-center a{
+  margin:0 15px;
+  color:#00f5ff;
+  text-decoration:none;
+  font-weight:bold;
+}
+.nav-center a:hover{
+  color:#fff;
+}
+
+/* HERO */
+.hero{position:relative;width:100%;height:90vh;overflow:hidden}
+.hero img{position:absolute;width:100%;height:100%;object-fit:cover;opacity:0;animation:slideShow 15s infinite}
+.hero img:nth-child(1){animation-delay:0s}
+.hero img:nth-child(2){animation-delay:5s}
+.hero img:nth-child(3){animation-delay:10s}
+@keyframes slideShow{
+  0%{opacity:0}
+  10%{opacity:1}
+  30%{opacity:1}
+  40%{opacity:0}
+  100%{opacity:0}
+}
+.hero-text{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(0,0,0,0.4);text-align:center;padding:20px}
+.hero-text h1{font-size:2rem;margin-bottom:10px}
+.hero-text p{font-size:1.1rem;color:#cfeeff}
+
+/* SECCIONES */
+section{padding:60px 20px}
+.container{max-width:1100px;margin:auto}
+h2{margin-bottom:30px;color:var(--electric);text-align:center}
+
+/* PRODUCTOS */
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:rgba(255,255,255,0.05);padding:15px;border-radius:10px;text-align:center}
+.card img{max-width:100%;border-radius:10px;margin-bottom:10px}
+.card h3{margin-bottom:8px}
+.card p{color:#cfeeff;font-size:0.95rem}
+
+/* CONTACTO */
+form{display:flex;flex-direction:column;gap:15px;max-width:500px;margin:auto}
+input,textarea{padding:10px;border:none;border-radius:6px}
+button{padding:12px;background:linear-gradient(90deg,#00f5ff,#00b7ff);border:none;color:#012;font-weight:bold;border-radius:8px;cursor:pointer}
+button:hover{opacity:0.9}
+.contact-info{margin-top:30px;font-size:0.95rem;color:#cfeeff;text-align:center}
+
+/* BOTÓN WHATSAPP FLOTANTE */
+.whatsapp-float{position:fixed;bottom:20px;right:20px;background:linear-gradient(90deg,var(--electric),var(--accent));padding:12px;border-radius:50%;box-shadow:0 6px 15px rgba(0,0,0,0.3)}
+.whatsapp-float img{width:32px;height:32px}
+
+/* FOOTER */
+footer{text-align:center;padding:20px;background:#001a2b;color:#a8eaff;font-size:0.9rem}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header>
+  <nav>
+    <div class="nav-left">
+      <img src="jh.png" alt="">
+      <span></span>
+    </div>
+    <div class="nav-center">
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </nav>
+</header>
+
+<!-- INICIO / HERO -->
+<section class="hero" id="inicio">
+  <img src="https://picsum.photos/1200/800?random=1" alt="Cámaras de seguridad">
+  <img src="https://picsum.photos/1200/800?random=2" alt="Cercos eléctricos">
+  <img src="https://picsum.photos/1200/800?random=3" alt="Seguridad">
+  <div class="hero-text">
+    <h1>Soluciones Eléctricas y Sistemas de Seguridad</h1>
+    <p>Protección total con cámaras de vigilancia y cercos eléctricos</p>
+  </div>
+</section>
+
+<!-- PRODUCTOS -->
+<section id="productos">
+  <div class="container">
+    <h2>Productos</h2>
+    <div class="products">
+      <div class="card">
+        <img src="camara_1.jpeg" alt="Cámara de seguridad 1">
+        <h3>Cámara IP HD</h3>
+        <p>Resolución Full HD, visión nocturna, acceso desde celular.</p>
+      </div>
+      <div class="card">
+        <img src="camara_2.jpeg" alt="Cámara de seguridad 2">
+        <h3>Kit 4 cámaras DVR</h3>
+        <p>Instalación para hogares o negocios, grabación continua.</p>
+      </div>
+      <div class="card">
+        <img src="WhatsApp Image 2025-10-03 at 5.58.42 PM (1).jpeg" alt="Cerca eléctrica">
+        <h3>Cerco eléctrico</h3>
+        <p>Protección perimetral de alta seguridad.</p>
+      </div>
+        <div class="card">
+        <img src="cerco_1.jpeg" alt="Cerca eléctrica">
+        <h3>Cerco eléctrico</h3>
+        <p>Protección perimetral de alta seguridad.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="container">
+    <h2>Contacto</h2>
+    <form>
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu correo" required>
+      <textarea rows="5" placeholder="Escribe tu mensaje aquí" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+    <div class="contact-info">
+      <p><strong>Teléfono:</strong> +51 988221906</p>
+      <p><strong>Email:</strong> Jh0777@hotmail.com</p>
+      <p><strong>WhatsApp:</strong> <a href="https://wa.me/qr/VEOXV3CIU5RGE1" target="_blank" style="color:#00f5ff">Haz clic aquí para escribirnos</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- BOTÓN DE WHATSAPP FLOTANTE -->
+<a class="whatsapp-float" href="https://wa.me/qr/VEOXV3CIU5RGE1" target="_blank">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 Soluciones Eléctricas y Sistemas de Seguridad</p>
+</footer>
+
+</body>
+</html>
